@@ -1,10 +1,10 @@
 ---
 Date: 2026-12-17
-Version: 0.6
+Version: 0.6.1
 Author: Grzegorz Wilk
 Status: preparation of a 1-hour workshop
 Sources: workshop notes WK-PHY 2026-12-17 (scenario S0–S6, principle P0, Oxygen notes)
-People: Grzegorz Wilk (BIMNarrator, BIMLAB), Lorenzo, Danilo, Nino (the Team)
+People: Grzegorz Wilk (BIMNarrator, BIMLAB), the Team (three members)
 ---
 	
 # CW-PHY: Context Workshop with the Physarium Team
@@ -23,7 +23,7 @@ People: Grzegorz Wilk (BIMNarrator, BIMLAB), Lorenzo, Danilo, Nino (the Team)
 - Team is feeding Him with new experiences
 - The BIMNarrator - Grzegorz, tells the story of the Flâneur, and the Team follows it.
 - The Flâneur walks its surroundings, a space built from the Team's notes.
-- The Team (Lorenzo, Danilo, Nino) adds roles, ways of passing information and words from their mother tongues.
+- The Team adds roles, ways of passing information and words from their mother tongues.
 - The rule for the hour is the Imperative of creating Oxygen: every activity becomes a Note.
 
 ## 3. Report
@@ -31,7 +31,7 @@ People: Grzegorz Wilk (BIMNarrator, BIMLAB), Lorenzo, Danilo, Nino (the Team)
 ```yaml
 # ════════════════════════════════════════════════════════════
 #   CW - P H Y          C O N T E X T   W O R K S H O P
-#   report · 2026-12-17 · v0.6
+#   report · 2026-12-17 · v0.6.1
 # ════════════════════════════════════════════════════════════
 
 project:        CW-PHY Context Workshop
@@ -67,7 +67,7 @@ roles:
     does:       turns the walk into a story
 
   team:
-    who:        [Lorenzo, Danilo, Nino]
+    who:        [Team member 1, Team member 2, Team member 3]
     does:       follows · builds the space with notes
 
 

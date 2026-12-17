@@ -3,9 +3,9 @@ document_type: context_instruction
 model_addressee: any LLM (Claude, ChatGPT, Gemini, local model)
 author: Grzegorz Wilk
 date: 2026-12-17
-version: 0.6
+version: 0.6.1
 project: CW-PHY: Context Workshop with the Physarium Team
-intended_reader: the Team (Lorenzo, Danilo, Nino) and Grzegorz
+intended_reader: the Team (three members) and Grzegorz
 related_files:
   - TEMPLATE.md
   - PROJECT_PHY.md
